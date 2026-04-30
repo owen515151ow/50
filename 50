@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="g" placeholder="1-10">
+<button onclick="check()">Guess</button>
+<p id="out"></p>
+
+<script>
+let n = Math.floor(Math.random()*10)+1;
+function check(){
+  let v = +g.value;
+  out.innerText = v===n ? "Correct!" : "Try again";
+}
+</script>
+</body>
+</html>
